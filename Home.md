@@ -1,3 +1,5 @@
+![Kotlin Version](https://img.shields.io/badge/Kotlin-1.9.22-blue?style=flat&logo=kotlin)
+
 | Week |   Dates   |  Phase  |        Themes              | Notes       |
 | ---: |   :---:   |  :---:  |        :----:              | :----       |
 | 1 | 19/2 .. 24/2 |         | *git* ; *gradle* ; Testing | Introdution |
